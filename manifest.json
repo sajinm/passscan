@@ -1,0 +1,9 @@
+{
+  "short_name": "PassScan",
+  "name": "Android OpenCV Boarding Pass Scanner",
+  "start_url": "./index.html",
+  "background_color": "#111111",
+  "theme_color": "#00ccff",
+  "display": "standalone",
+  "orientation": "portrait"
+}
